@@ -54,3 +54,12 @@ coverage/
 tmp/
 temp/
 *.tmp
+
+# Android debug files
+*.hprof
+
+# Large files
+*.apk
+*.aab
+*.aab
+*.ipa
