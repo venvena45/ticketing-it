@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-on-surface": "#eaf1ff", "secondary-fixed": "#dbe1ff", "primary-container": "#1e3a8a", "on-error": "#ffffff", "on-error-container": "#93000a", "on-tertiary-container": "#4ebdb0", "surface-container-highest": "#d3e4fe", "outline-variant": "#c5c5d3", "surface-bright": "#f8f9ff", "on-background": "#0b1c30", "on-primary-fixed-variant": "#264191", "inverse-surface": "#213145", "secondary-fixed-dim": "#b4c5ff", "surface-variant": "#d3e4fe", "surface": "#f8f9ff", "error-container": "#ffdad6", "on-surface": "#0b1c30", "on-primary": "#ffffff", "outline": "#757682", "primary": "#00236f", "error": "#ba1a1a", "tertiary-container": "#004942", "on-secondary-container": "#fefcff", "on-secondary-fixed": "#00174b", "surface-tint": "#4059aa", "tertiary-fixed": "#89f5e7", "surface-container": "#e5eeff", "tertiary": "#00312c", "secondary-container": "#316bf3", "surface-container-lowest": "#ffffff", "surface-dim": "#cbdbf5", "on-tertiary": "#ffffff", "secondary": "#0051d5", "background": "#f8f9ff", "surface-container-high": "#dce9ff", "inverse-primary": "#b6c4ff", "primary-fixed": "#dce1ff", "on-secondary": "#ffffff", "on-primary-container": "#90a8ff", "on-tertiary-fixed-variant": "#005049", "tertiary-fixed-dim": "#6bd8cb", "on-primary-fixed": "#00164e", "surface-container-low": "#eff4ff", "on-tertiary-fixed": "#00201d", "primary-fixed-dim": "#b6c4ff", "on-surface-variant": "#444651", "on-secondary-fixed-variant": "#003ea8" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "gutter": "1rem", "space-lg": "1.5rem", "space-md": "1rem", "gutter-compact": "0.75rem", "space-xl": "2rem" }, fontFamily: { "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"], "label-md": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "label-lg": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Inter"], "headline-sm": ["Inter"], "body-md": ["Inter"] }, fontSize: { "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant text-label-sm font-label-sm select-none"><span class="font-medium tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><button aria-label="Go Back" class="w-11 h-11 -ml-2 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface active:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="IT Support Shield Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1UrOGZMyyaU2deIx3WgRKmmkUGjflNoHjf9NdNpIlNQpX2mDVZ5ghkA9hOPzKt_haHT2Pwuk9bVTWUxAut9FbhLiYhDb4VbLON51k8SJrDEELOcffzAJkMYF_6UyYKMdu6nWqC4vhUIkt_DsCgCEK7ymH3KLhLAYiOR3iu73vbXoUq862rrBp8SjI_5idXMSJAEk0rRYpoIv316ucpPShUguwHgWXyBFo7sDgEn0cclh6fACFjw8RrF0AA"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold truncate">MedIT Support</span><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Ticket Detail</h1></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_4px_rgba(0,0,0,0.08)] ring-2 ring-surface-container-lowest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkNHKYBhG46glYr0qTyYAADa5fu5X6XNe0cpg6IjbZ1ndmS2Wk909Qoo5OhlNEFOMjGnxdz5EtVec3JFh5MwJhH10JS47tzXdqmLbNFn1AV7sdppsMFuOU80S1ToVq25ZPHCVtKNYV05zqqsyVFdtsqI0fU-tvPDdxThsjnNq7qu8-iqMGLQiXnXxSvXDPNo32z8rgZEv0nRmdA5biITJpV7Hglr3H8gtEsEYclxticqjw_LsFq62c"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-20 pb-safe bg-surface px-margin"><div class="flex flex-col w-full pb-28 gap-space-md">
+<!-- Key Ticket Metadata Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error"></div>
+<!-- Header Meta & SLA Row -->
+<div class="flex items-center justify-between gap-space-sm pl-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">#TK-2025-0842</span>
+<button aria-label="Salin nomor tiket" class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:bg-surface-container-high transition-colors" id="copyBtn">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+<span class="hidden text-label-sm font-label-sm bg-inverse-surface text-inverse-on-surface px-space-xs py-0.5 rounded shadow-sm" id="copyToast">Tersalin!</span>
+</div>
+<!-- Priority Pill -->
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span>
+        CRITICAL • SLA 4 Jam
+      </span>
+</div>
+<!-- Title -->
+<div class="mt-space-sm pl-space-xs">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold leading-snug">
+        SIMRS Error saat Bridging BPJS / SEP Pasien Rawat Inap
+      </h2>
+</div>
+<!-- Location & Reporter Info -->
+<div class="mt-space-sm pl-space-xs flex flex-col gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">meeting_room</span>
+<span class="font-medium text-on-surface">Rawat Inap Teratai Lt. 3</span>
+<span>•</span>
+<span>Bed 301 - 308</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-outline">person</span>
+<span>Pelapor: <strong class="font-semibold text-on-surface">Ns. Siti Rahayu</strong> (08:15 WIB)</span>
+</div>
+</div>
+<!-- Status & SLA Countdown Progress -->
+<div class="mt-space-md pl-space-xs pt-space-sm bg-surface-container-low p-space-sm rounded-lg">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-1.5">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+</span>
+<span class="font-label-md text-label-md text-amber-800 font-bold uppercase tracking-wider">Status: IN PROGRESS</span>
+</div>
+<div class="flex items-center gap-1 text-amber-900 font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px]">timer</span>
+<span class="font-semibold">Sisa SLA: 3 Jam 25 Menit</span>
+</div>
+</div>
+<!-- SLA Progress Bar -->
+<div class="w-full bg-surface-container-highest h-2 rounded-full overflow-hidden flex">
+<div class="bg-secondary h-full rounded-full transition-all duration-500" style="width: 70%"></div>
+</div>
+<div class="flex justify-between text-on-surface-variant font-label-sm text-label-sm mt-1">
+<span>08:15 WIB Dimulai</span>
+<span class="text-error font-medium">Batas: 12:15 WIB</span>
+</div>
+</div>
+</div>
+<!-- Assigned Technician Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Teknisi Bertugas</span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> On Duty
+      </span>
+</div>
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="relative flex-shrink-0">
+<img class="w-12 h-12 rounded-full object-cover shadow-sm" data-alt="Close-up professional portrait of Indonesian male hospital IT engineer Ahmad Fauzi wearing a blue technical lanyard in a sterile clean hospital server environment, friendly confident expression, soft natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvXT8EtUVr2216IktiONltboCOxRGU_y82B31kobmi7Tp4HO9zZljOLj8PT1R7QiEL6wq9lJ_4OOkW5RXvQptoUhqDm3Z8PcKk-O21JdR_vYWVEOe-AeJk_SqAgigi-SaMaZci8hCJembHH9fhL_hOOjEBcQeFWmQQ5Sl3OPypM05tWFQtjxCJrCAbOCZWnAXVKKr5mNf7BiCiPYXIrF0d_MMS1ZehWJ7yk7UtBht16a9swOQm3_UW"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-tertiary-container rounded-full ring-2 ring-surface-container-lowest flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px] text-on-tertiary-container font-bold">check</span>
+</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold truncate">Ahmad Fauzi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Senior IT Support &amp; DB SIMRS</p>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="flex items-center gap-1 flex-shrink-0">
+<a aria-label="Telepon Ext 104" class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary hover:bg-surface-container active:scale-95 transition-all" href="tel:104">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+<a aria-label="Chat WhatsApp Teknisi" class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-tertiary hover:bg-surface-container active:scale-95 transition-all" href="https://wa.me/#" rel="noopener" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<button aria-label="Lihat Posisi Teknisi" class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center active:scale-95 transition-all shadow-sm" onclick="toggleMapModal()">
+<span class="material-symbols-outlined text-[20px]">near_me</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Incident Evidence Attachment Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">attachment</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Bukti Kendala Lampiran</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 Berkas (PNG, 412 KB)</span>
+</div>
+<div class="relative rounded-lg overflow-hidden bg-surface-container cursor-pointer group" onclick="toggleLightbox()">
+<img class="w-full h-36 object-cover object-center group-hover:scale-102 transition-transform duration-200" data-alt="Screenshot of a hospital SIMRS software dialog box in Indonesian showing a red alert banner with error message Error Code 504 Gateway BPJS Bridging Timeout connection failed to dinkes server on a desktop workstation screen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUFyvGqiyizfLpny13xzLkJMqdS2rYdQ9xW2iCDt80YnrT5Z7ujQ1FbzYe_IlEE-N9_-l2bGHHNOLybiUyYE69VPXELqRBRIduI8pWWydXSH-hpsAPlqVMMHxAvxmO9OgVY3rS1BxIrLTK2apYbVg8VIi5s1qmYnxXdNmJuRfLL_38ehiz5P-BBHdDYvOWugRUowq8hYNRHlkT9U_iARTME7htP9KHuFGA836SRfgnxQninSm77uAk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent flex items-end justify-between p-space-sm">
+<div class="flex items-center gap-1 text-surface-container-lowest">
+<span class="material-symbols-outlined text-[18px]">bug_report</span>
+<span class="font-label-sm text-label-sm font-semibold">Error 504: Gateway Timeout</span>
+</div>
+<span class="bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">fullscreen</span> Perbesar
+        </span>
+</div>
+</div>
+</div>
+<!-- Stepper Workflow Timeline -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">timeline</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Timeline &amp; Progres Penanganan</span>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 bg-surface-container text-on-surface-variant rounded-full font-medium">Langkah 3 dari 6</span>
+</div>
+<div class="flex flex-col relative pl-2">
+<!-- Continuous vertical progress line -->
+<div class="absolute left-6 top-3 bottom-6 w-0.5 bg-surface-container-highest"></div>
+<!-- Completed Line Highlight for Step 1-3 -->
+<div class="absolute left-6 top-3 h-44 w-0.5 bg-secondary-container"></div>
+<!-- Step 1: OPEN (Completed) -->
+<div class="relative flex items-start gap-space-md pb-space-md group">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center z-10 flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">1. TIKET DIBUAT (OPEN)</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">08:15 WIB</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Tiket kendala bridging BPJS berhasil didaftarkan oleh pelapor Ns. Siti Rahayu melalui portal SIMRS.
+          </p>
+</div>
+</div>
+<!-- Step 2: ASSIGNED (Completed) -->
+<div class="relative flex items-start gap-space-md pb-space-md group">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center z-10 flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-bold">2. DITUGASKAN (ASSIGNED)</h4>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">08:22 WIB</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Sistem otomatis mendisposisikan tiket prioritas Critical ke Queue Tim SIMRS (Teknisi: Ahmad Fauzi).
+          </p>
+</div>
+</div>
+<!-- Step 3: IN PROGRESS (Active) -->
+<div class="relative flex items-start gap-space-md pb-space-md group">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center z-10 flex-shrink-0 shadow-md">
+<span class="material-symbols-outlined text-[18px] animate-spin">sync</span>
+</div>
+<div class="flex-1 min-w-0 pt-0.5 bg-surface-container-low p-space-sm rounded-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<h4 class="font-label-lg text-label-lg text-secondary font-bold">3. SEDANG DITANGANI</h4>
+<span class="px-1.5 py-0.2 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm rounded uppercase font-semibold">Aktif</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">08:35 WIB</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">
+            Teknisi Ahmad Fauzi mulai investigasi log middleware server bridging BPJS &amp; cek status tunnel VPN Dinkes.
+          </p>
+</div>
+</div>
+<!-- Step 4: WAITING USER (Pending) -->
+<div class="relative flex items-start gap-space-md pb-space-md opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10 flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">contact_support</span>
+</div>
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">4. MENUNGGU VERIFIKASI USER</h4>
+<span class="font-label-sm text-label-sm text-outline">-</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Validasi uji bridging SEP secara langsung oleh perawat ruangan setelah perbaikan konfigurasi.
+          </p>
+</div>
+</div>
+<!-- Step 5: RESOLVED (Pending) -->
+<div class="relative flex items-start gap-space-md pb-space-md opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10 flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">task_alt</span>
+</div>
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">5. SELESAI (RESOLVED)</h4>
+<span class="font-label-sm text-label-sm text-outline">-</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Service bridging normal, tes transmisi data BPJS sukses 100%.
+          </p>
+</div>
+</div>
+<!-- Step 6: CLOSED (Pending) -->
+<div class="relative flex items-start gap-space-md opacity-60">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center z-10 flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex items-center justify-between">
+<h4 class="font-label-lg text-label-lg text-on-surface font-semibold">6. DITUTUP (CLOSED)</h4>
+<span class="font-label-sm text-label-sm text-outline">-</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Konfirmasi tanda tangan digital / rating pelayanan oleh Ns. Siti Rahayu.
+          </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Real-time Ticket Discussions -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">forum</span>
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Diskusi Langsung Lapangan</span>
+</div>
+<span class="inline-flex items-center gap-1 text-label-sm font-label-sm text-tertiary">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span> Terhubung Real-time
+      </span>
+</div>
+<!-- Messages Flow Container -->
+<div class="flex flex-col gap-space-sm mb-space-md" id="commentsContainer">
+<!-- Comment 1: Technician -->
+<div class="flex items-start gap-space-xs max-w-[90%]">
+<img class="w-7 h-7 rounded-full object-cover flex-shrink-0 mt-1" data-alt="Avatar icon of technician Ahmad Fauzi wearing dark medical scrub cap and glasses smiling pleasantly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaQpiyt5eP_mHnBVIJciHZ9uNuWaK4hR2z7zzvNiYcMybYtvs2lKqExKNeO5hojuQH3rKLMIeAPqad2wr6oFoZSWFP0CUfQcgC4ykHUS7xdzNfTYasssKGY2uV9n48h64XO3iiAgjVDgUd11saub3q41IbvewC-K2Pc5lf54E1K2HjIUCOLX09q1E5JI83hWqGWCwi2gpbVynUL5hWzruLujAmXtSlBZChVLjz36JGt0zNGAG655ku"/>
+<div class="bg-surface-container-low rounded-2xl rounded-tl-none p-3 shadow-sm">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-label-sm text-label-sm font-bold text-primary">Ahmad Fauzi (IT SIMRS)</span>
+<span class="font-label-sm text-label-sm text-outline">08:40 WIB</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+            Selamat pagi Ns. Siti, kami sedang merestart service bridging middleware BPJS dan mengecek koneksi VPN dinkes. Mohon tunggu sekitar 10 menit.
+          </p>
+</div>
+</div>
+<!-- Comment 2: Ward Nurse User -->
+<div class="flex items-start gap-space-xs max-w-[90%] self-end flex-row-reverse">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-sm flex-shrink-0 mt-1">
+          SR
+        </div>
+<div class="bg-secondary text-on-secondary rounded-2xl rounded-tr-none p-3 shadow-sm">
+<div class="flex items-center justify-end gap-2 mb-0.5">
+<span class="font-label-sm text-label-sm font-bold text-white">Ns. Siti Rahayu (Pelapor)</span>
+<span class="font-label-sm text-label-sm text-surface-container-high opacity-90">08:44 WIB</span>
+</div>
+<p class="font-body-sm text-body-sm text-white">
+            Baik Pak Fauzi, saat ini ada 3 pasien pulang yang sedang menunggu cetak SEP. Terima kasih banyak atas update cepatnya 🙏
+          </p>
+</div>
+</div>
+</div>
+<!-- Add comment input box -->
+<form class="flex items-center gap-space-xs bg-surface-container-low p-1.5 rounded-xl" id="commentForm" onsubmit="handleSendComment(event)">
+<button aria-label="Lampirkan foto" class="w-9 h-9 rounded-lg flex items-center justify-center text-on-surface-variant hover:bg-surface-container active:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+</button>
+<input class="flex-1 bg-transparent border-none text-body-sm font-body-sm text-on-surface placeholder:text-outline focus:outline-none px-1" id="commentInput" placeholder="Tulis instruksi atau respons tambahan..." type="text"/>
+<button aria-label="Kirim Pesan" class="w-9 h-9 rounded-lg bg-secondary text-on-secondary flex items-center justify-center active:scale-95 transition-all shadow-sm" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</div>
+<!-- Sticky Bottom Fixed Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 p-margin bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_-4px_16px_rgba(0,0,0,0.06)] z-40">
+<div class="max-w-md mx-auto flex flex-col gap-2">
+<!-- Resolution Primary CTA -->
+<button class="w-full h-12 rounded-xl bg-tertiary-container text-on-tertiary-container font-label-lg text-label-lg flex items-center justify-center gap-2 font-bold active:scale-[0.99] transition-transform shadow-sm" onclick="handleResolveTicket()">
+<span class="material-symbols-outlined text-[20px] text-on-tertiary-container">check_circle</span>
+        Konfirmasi Masalah Teratasi (Tutup Tiket)
+      </button>
+<!-- Secondary Supervisor Escalation -->
+<button class="w-full h-11 rounded-xl bg-surface-container text-error font-label-lg text-label-lg flex items-center justify-center gap-2 font-semibold active:bg-surface-container-high transition-colors" onclick="handleEscalateTicket()">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+        Eskalasi ke Supervisor IT (Code Blue IT)
+      </button>
+</div>
+</div>
+<!-- Lightbox Modal (Hidden by default) -->
+<div class="fixed inset-0 bg-inverse-surface/90 backdrop-blur-sm z-50 hidden flex-col items-center justify-center p-margin" id="lightboxModal">
+<div class="w-full max-w-md bg-surface-container-lowest rounded-xl overflow-hidden shadow-xl flex flex-col">
+<div class="p-space-sm flex items-center justify-between bg-surface-container">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Detail Error Log 504</span>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high" onclick="toggleLightbox()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-sm">
+<img class="w-full rounded-lg object-contain" data-alt="Enlarged high-contrast screen capture showing hospital BPJS Bridging JSON response body error with HTTP status 504 Gateway Time-out timestamp 08:14:52 WIB." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUwD2edTGGQtj1qFp18O2kweEBA9iylaff-iqHT1BpAEMx61ykGcOmVuc14hjLzCwrBnCxAsGJgu4bImWvraF5AjU5ODK1l9K2ySISd4rrh9w893cb7OZfsD_TEWv0saBtBFY2mXzZUGgmFb0YX1lilvFzTLoiGKfmJBfNEoAGnMIoehKvhOZ0WepkR0p2K4UYAsWrWr4WDHYfJKcA_G3uJu4kBSbadFNy9s7j4NSCKyHmM1v-fdXW"/>
+</div>
+<div class="p-space-sm bg-surface-container-low text-body-sm font-body-sm text-on-surface-variant flex justify-between items-center">
+<span>Endpoint: /vclaim-rest/Peserta/sep/2025</span>
+<button class="px-3 py-1 bg-secondary text-on-secondary rounded-lg font-label-sm text-label-sm font-medium" onclick="toggleLightbox()">Tutup</button>
+</div>
+</div>
+</div>
+<!-- Technician Map Location Modal (Hidden by default) -->
+<div class="fixed inset-0 bg-inverse-surface/80 backdrop-blur-sm z-50 hidden flex-col items-center justify-end p-0" id="techMapModal">
+<div class="w-full max-w-md bg-surface-container-lowest rounded-t-2xl shadow-xl flex flex-col p-space-md max-h-[80vh]">
+<div class="flex items-center justify-between pb-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Lokasi Teknisi Terkini</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ahmad Fauzi sedang berada di Server Room</p>
+</div>
+<button class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high" onclick="toggleMapModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="w-full h-52 bg-surface-container-high rounded-xl overflow-hidden relative my-space-sm" data-location="Hospital Server Room, Gedung Penunjang Medik Lantai 2" style="">
+<div class="absolute inset-0 flex items-center justify-center flex-col bg-surface-container-highest/60 text-on-surface p-space-md text-center">
+<span class="material-symbols-outlined text-secondary text-[36px] animate-bounce">dns</span>
+<span class="font-headline-sm text-headline-sm font-bold mt-1">Ruang Server Data Center SIMRS</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Gedung Utama Lantai 2 (Jarak 120m dari R. Teratai)</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<span class="font-label-md text-label-md text-tertiary font-bold">Estimasi Tiba di Lokasi: 4 Menit</span>
+<button class="px-4 py-2 bg-secondary text-on-secondary rounded-lg font-label-md text-label-md font-semibold" onclick="toggleMapModal()">Tutup Peta</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function toggleLightbox() {
+    const modal = document.getElementById('lightboxModal');
+    modal.classList.toggle('hidden');
+    modal.classList.toggle('flex');
+  }
+
+  function toggleMapModal() {
+    const modal = document.getElementById('techMapModal');
+    modal.classList.toggle('hidden');
+    modal.classList.toggle('flex');
+  }
+
+  const copyBtn = document.getElementById('copyBtn');
+  const copyToast = document.getElementById('copyToast');
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText('#TK-2025-0842');
+      copyToast.classList.remove('hidden');
+      setTimeout(() => {
+        copyToast.classList.add('hidden');
+      }, 1800);
+    });
+  }
+
+  function handleSendComment(event) {
+    event.preventDefault();
+    const input = document.getElementById('commentInput');
+    const text = input.value.trim();
+    if (!text) return;
+
+    const container = document.getElementById('commentsContainer');
+    const bubble = document.createElement('div');
+    bubble.className = 'flex items-start gap-space-xs max-w-[90%] self-end flex-row-reverse animate-fade-in';
+    bubble.innerHTML = `
+      <div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-bold text-label-sm flex-shrink-0 mt-1">
+        SR
+      </div>
+      <div class="bg-secondary text-on-secondary rounded-2xl rounded-tr-none p-3 shadow-sm">
+        <div class="flex items-center justify-end gap-2 mb-0.5">
+          <span class="font-label-sm text-label-sm font-bold text-white">Ns. Siti Rahayu</span>
+          <span class="font-label-sm text-label-sm text-surface-container-high opacity-90">Baru saja</span>
+        </div>
+        <p class="font-body-sm text-body-sm text-white">${text}</p>
+      </div>
+    `;
+    container.appendChild(bubble);
+    input.value = '';
+    bubble.scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function handleResolveTicket() {
+    if (confirm('Konfirmasi bahwa bridging BPJS pada Ruang Teratai telah berfungsi normal dan tiket ini dapat diselesaikan?')) {
+      alert('Terima kasih! Tiket #TK-2025-0842 telah ditandai Selesai (Resolved).');
+    }
+  }
+
+  function handleEscalateTicket() {
+    if (confirm('Eskalasi darurat ke Supervisor On-Duty & Manajer IT RS?')) {
+      alert('Tiket berhasil dieskalasi ke Supervisor IT. Notifikasi broadcast darurat telah dikirim.');
+    }
+  }
+</script></main></body></html>

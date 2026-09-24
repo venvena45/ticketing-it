@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "inverse-on-surface": "#eaf1ff", "secondary-fixed": "#dbe1ff", "primary-container": "#1e3a8a", "on-error": "#ffffff", "on-error-container": "#93000a", "on-tertiary-container": "#4ebdb0", "surface-container-highest": "#d3e4fe", "outline-variant": "#c5c5d3", "surface-bright": "#f8f9ff", "on-background": "#0b1c30", "on-primary-fixed-variant": "#264191", "inverse-surface": "#213145", "secondary-fixed-dim": "#b4c5ff", "surface-variant": "#d3e4fe", "surface": "#f8f9ff", "error-container": "#ffdad6", "on-surface": "#0b1c30", "on-primary": "#ffffff", "outline": "#757682", "primary": "#00236f", "error": "#ba1a1a", "tertiary-container": "#004942", "on-secondary-container": "#fefcff", "on-secondary-fixed": "#00174b", "surface-tint": "#4059aa", "tertiary-fixed": "#89f5e7", "surface-container": "#e5eeff", "tertiary": "#00312c", "secondary-container": "#316bf3", "surface-container-lowest": "#ffffff", "surface-dim": "#cbdbf5", "on-tertiary": "#ffffff", "secondary": "#0051d5", "background": "#f8f9ff", "surface-container-high": "#dce9ff", "inverse-primary": "#b6c4ff", "primary-fixed": "#dce1ff", "on-secondary": "#ffffff", "on-primary-container": "#90a8ff", "on-tertiary-fixed-variant": "#005049", "tertiary-fixed-dim": "#6bd8cb", "on-primary-fixed": "#00164e", "surface-container-low": "#eff4ff", "on-tertiary-fixed": "#00201d", "primary-fixed-dim": "#b6c4ff", "on-surface-variant": "#444651", "on-secondary-fixed-variant": "#003ea8" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "gutter": "1rem", "space-lg": "1.5rem", "space-md": "1rem", "gutter-compact": "0.75rem", "space-xl": "2rem" }, fontFamily: { "headline-md": ["Inter"], "headline-lg-mobile": ["Inter"], "label-md": ["Inter"], "body-lg": ["Inter"], "body-sm": ["Inter"], "label-lg": ["Inter"], "label-sm": ["Inter"], "headline-lg": ["Inter"], "headline-sm": ["Inter"], "body-md": ["Inter"] }, fontSize: { "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-6 px-margin flex items-center justify-between text-on-surface-variant text-label-sm font-label-sm select-none"><span class="font-medium tracking-tight">09:41</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[14px]">signal_cellular_alt</span><span class="material-symbols-outlined text-[14px]">wifi</span><span class="material-symbols-outlined text-[14px]">battery_full</span></div></div><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><img alt="IT Support Shield Logo" class="h-8 w-auto object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida/AEtjO1UrOGZMyyaU2deIx3WgRKmmkUGjflNoHjf9NdNpIlNQpX2mDVZ5ghkA9hOPzKt_haHT2Pwuk9bVTWUxAut9FbhLiYhDb4VbLON51k8SJrDEELOcffzAJkMYF_6UyYKMdu6nWqC4vhUIkt_DsCgCEK7ymH3KLhLAYiOR3iu73vbXoUq862rrBp8SjI_5idXMSJAEk0rRYpoIv316ucpPShUguwHgWXyBFo7sDgEn0cclh6fACFjw8RrF0AA"/><div class="flex flex-col min-w-0"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold truncate">MedIT Support</span><h1 class="font-headline-sm text-headline-sm text-on-surface truncate">Profil Pengguna</h1></div></div><div class="flex items-center gap-space-xs flex-shrink-0"><button aria-label="Search Tickets" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface active:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Notifications" class="relative w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container hover:text-on-surface active:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2 right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-error text-on-error font-label-sm text-[10px] flex items-center justify-center font-bold">3</span></button><div class="pl-space-xs flex items-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_4px_rgba(0,0,0,0.08)] ring-2 ring-surface-container-lowest" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkNHKYBhG46glYr0qTyYAADa5fu5X6XNe0cpg6IjbZ1ndmS2Wk909Qoo5OhlNEFOMjGnxdz5EtVec3JFh5MwJhH10JS47tzXdqmLbNFn1AV7sdppsMFuOU80S1ToVq25ZPHCVtKNYV05zqqsyVFdtsqI0fU-tvPDdxThsjnNq7qu8-iqMGLQiXnXxSvXDPNo32z8rgZEv0nRmdA5biITJpV7Hglr3H8gtEsEYclxticqjw_LsFq62c"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-28 bg-surface px-margin"><div class="flex flex-col w-full gap-space-md">
+<!-- Profil Header Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-start gap-space-md">
+<!-- Avatar Section with Status and Camera Button -->
+<div class="relative flex-shrink-0">
+<div class="w-20 h-20 rounded-full overflow-hidden shadow-md bg-surface-container">
+<img alt="Ns. Siti Rahayu, S.Kep." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WxCRenb_9Em3s41_gXi08k9Y065vfkbdJiFIf5ZP9XuNwPYL1qNFn8yKtXgxEcndT4GEa30Hv8ey6R0xoGxaSFIv90XQUbDf_3yH2_-v7Z1ATMopJq56BzuY9Y0fC8LGKtv187bAIWnu69Rvyh4KkayoF-PHobjTKUApTNX2DBIRCLnKsdQDEwa4votBmvKeEWl7ifqJeTaboVtLSKlrwriEgqC-ldnGq6VSfBZBarNTDQjMSXf0LSBzg"/>
+</div>
+<!-- Active Status Badge -->
+<span class="absolute bottom-0 right-0 flex items-center justify-center w-5 h-5 rounded-full bg-surface-container-lowest shadow">
+<span class="w-3.5 h-3.5 rounded-full bg-emerald-500 animate-pulse"></span>
+</span>
+<!-- Edit Photo Trigger -->
+<button aria-label="Ubah foto profil" class="absolute -top-1 -right-1 w-7 h-7 rounded-full bg-secondary text-on-secondary shadow flex items-center justify-center active:scale-95 transition-transform" id="btn-change-photo">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+</button>
+</div>
+<!-- Identity Meta -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center gap-space-xs mb-1">
+<span class="bg-emerald-50 text-emerald-700 font-label-sm text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+            Staf Medis Aktif
+          </span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate tracking-tight">
+          Ns. Siti Rahayu, S.Kep.
+        </h2>
+<p class="font-label-md text-label-md text-on-surface-variant tracking-normal">
+          NIP. 19890412 201502 2 004
+        </p>
+<p class="font-body-sm text-body-sm text-secondary font-medium mt-1 truncate">
+          Perawat PJ Shift - R. Inap Teratai Lt. 3
+        </p>
+</div>
+</div>
+<!-- Workplace & Contacts Detail Box -->
+<div class="bg-surface-container-low rounded-lg p-space-sm flex flex-col gap-2">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary flex-shrink-0">local_hospital</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">RSUD Dr. Soetomo Surabaya</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary flex-shrink-0">mail</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">siti.rahayu@rs-soetomo.id</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-emerald-600 flex-shrink-0">chat</span>
+<span class="font-body-sm text-body-sm text-on-surface">0812-3456-7890 (WhatsApp Terhubung)</span>
+</div>
+</div>
+</section>
+<!-- Metric Statistics Grid -->
+<section class="grid grid-cols-3 gap-space-xs">
+<!-- Stat 1: Total Tiket -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex flex-col items-center text-center justify-center">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-secondary mb-1">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">21</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Total Laporan</span>
+</div>
+<!-- Stat 2: Selesai & SLA -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex flex-col items-center text-center justify-center">
+<div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600 mb-1">
+<span class="material-symbols-outlined text-[18px]">task_alt</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">18</span>
+<span class="font-label-sm text-label-sm text-emerald-700 font-semibold mt-0.5">95% SLA</span>
+</div>
+<!-- Stat 3: Kepuasan Layanan -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm shadow-sm flex flex-col items-center text-center justify-center">
+<div class="w-8 h-8 rounded-full bg-amber-50 flex items-center justify-center text-amber-600 mb-1">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">4.9</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Rating Respon</span>
+</div>
+</section>
+<!-- Kelompok Menu: Pengaturan Akun -->
+<section class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider px-1">
+      Pengaturan Akun &amp; Akses
+    </span>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
+<!-- Edit Biodata -->
+<button class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" id="btn-edit-profile">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Informasi Biodata &amp; Jabatan</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Ubah nama, kontak, &amp; unit tugas shift</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant flex-shrink-0 ml-2">chevron_right</span>
+</button>
+<!-- Keamanan & Password -->
+<button class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" id="btn-change-password">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">lock_reset</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Keamanan &amp; Ubah Password</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Terakhir diubah 30 hari lalu</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant flex-shrink-0 ml-2">chevron_right</span>
+</button>
+<!-- Lokasi & Ruangan Default -->
+<button class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" id="btn-default-room">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">meeting_room</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Unit &amp; Lokasi Default</span>
+<span class="font-body-sm text-body-sm text-secondary font-medium truncate">R. Teratai Bed 301-308</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant flex-shrink-0 ml-2">tune</span>
+</button>
+</div>
+</section>
+<!-- Kelompok Menu: Preferensi & Layanan -->
+<section class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider px-1">
+      Preferensi &amp; Bantuan IT
+    </span>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
+<!-- Notifikasi -->
+<button class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" id="btn-notification-settings">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Pengaturan Notifikasi</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Push alerts &amp; status WhatsApp</span>
+</div>
+</div>
+<div class="flex items-center gap-2 flex-shrink-0 ml-2">
+<span class="bg-surface-container-high text-secondary font-label-sm text-label-sm px-2 py-0.5 rounded-full font-semibold">Semua Aktif</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">chevron_right</span>
+</div>
+</button>
+<!-- Riwayat Tiket -->
+<a class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" href="#">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">history_toggle_off</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Riwayat Tiket Saya</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Arsip 18 tiket selesai &amp; rekap respon</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant flex-shrink-0 ml-2">chevron_right</span>
+</a>
+<!-- Panduan & FAQ -->
+<a class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" href="#">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Panduan &amp; FAQ Layanan IT</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">SOP SIMRS, printer macet, &amp; restart alat</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant flex-shrink-0 ml-2">chevron_right</span>
+</a>
+<!-- Hotline 24 Jam IT Helpdesk -->
+<a class="w-full min-h-[56px] px-space-md py-3 flex items-center justify-between text-left hover:bg-surface-container-low active:bg-surface-container transition-colors" href="tel:104">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-error-container flex items-center justify-center text-error flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Helpdesk IT / Hotline 24 Jam</span>
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+</div>
+<span class="font-body-sm text-body-sm text-error font-medium truncate">Ext. 104 / WhatsApp IT Jaga IGD &amp; Rawat Inap</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[20px] text-secondary flex-shrink-0 ml-2">call</span>
+</a>
+</div>
+</section>
+<!-- Logout Action & Version Info -->
+<section class="flex flex-col gap-space-md pt-2">
+<button class="w-full h-12 bg-error text-on-error rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:bg-red-800 transition-colors" id="btn-logout">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+      Keluar dari Akun (Logout)
+    </button>
+<div class="flex flex-col items-center text-center pb-2">
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span class="font-label-sm text-label-sm font-semibold">MedIT Mobile v1.0.4 (Build 2025)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant opacity-80 mt-0.5">
+        Sistem Pelaporan &amp; Manajemen Tiket Terintegrasi RS
+      </p>
+</div>
+</section>
+<!-- Modal Konfirmasi Logout (Single-screen safe overlay) -->
+<div aria-labelledby="modal-logout-title" aria-modal="true" class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden flex-col justify-end p-margin pb-24" id="logout-modal" role="dialog">
+<div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="w-12 h-12 rounded-full bg-error-container text-error flex items-center justify-center mx-auto">
+<span class="material-symbols-outlined text-[28px]">error</span>
+</div>
+<div class="text-center flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-on-surface" id="modal-logout-title">
+          Konfirmasi Keluar Akun?
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Tiket aktif dan pemberitahuan darurat tetap tersimpan. Anda perlu masuk kembali menggunakan kredensial SIMRS.
+        </p>
+</div>
+<div class="flex flex-col gap-2 mt-2">
+<button class="w-full h-12 bg-error text-on-error rounded-xl font-label-lg text-label-lg flex items-center justify-center" id="btn-confirm-logout">
+          Ya, Keluar Akun
+        </button>
+<button class="w-full h-12 bg-surface-container text-on-surface rounded-xl font-label-lg text-label-lg flex items-center justify-center" id="btn-cancel-logout">
+          Batal
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notifikasi Ringan -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded-full shadow-lg font-body-sm text-body-sm items-center gap-2 hidden transition-all duration-300" id="profile-toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">check_circle</span>
+<span id="toast-message">Perubahan tersimpan</span>
+</div>
+</div>
+<script>
+  (function () {
+    const btnLogout = document.getElementById('btn-logout');
+    const modalLogout = document.getElementById('logout-modal');
+    const btnCancelLogout = document.getElementById('btn-cancel-logout');
+    const btnConfirmLogout = document.getElementById('btn-confirm-logout');
+    const btnChangePhoto = document.getElementById('btn-change-photo');
+    const btnEditProfile = document.getElementById('btn-edit-profile');
+    const btnChangePassword = document.getElementById('btn-change-password');
+    const btnDefaultRoom = document.getElementById('btn-default-room');
+    const btnNotification = document.getElementById('btn-notification-settings');
+    const toast = document.getElementById('profile-toast');
+    const toastMsg = document.getElementById('toast-message');
+
+    let toastTimer;
+    function showToast(message) {
+      if (!toast) return;
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2500);
+    }
+
+    if (btnLogout && modalLogout) {
+      btnLogout.addEventListener('click', () => {
+        modalLogout.classList.remove('hidden');
+        modalLogout.classList.add('flex');
+      });
+    }
+
+    if (btnCancelLogout && modalLogout) {
+      btnCancelLogout.addEventListener('click', () => {
+        modalLogout.classList.add('hidden');
+        modalLogout.classList.remove('flex');
+      });
+    }
+
+    if (btnConfirmLogout && modalLogout) {
+      btnConfirmLogout.addEventListener('click', () => {
+        modalLogout.classList.add('hidden');
+        modalLogout.classList.remove('flex');
+        showToast('Berhasil keluar. Mengalihkan ke login SIMRS...');
+      });
+    }
+
+    if (btnChangePhoto) {
+      btnChangePhoto.addEventListener('click', () => {
+        showToast('Fitur unggah foto medis terbuka');
+      });
+    }
+
+    if (btnEditProfile) {
+      btnEditProfile.addEventListener('click', () => {
+        showToast('Membuka formulir biodata & jabatan');
+      });
+    }
+
+    if (btnChangePassword) {
+      btnChangePassword.addEventListener('click', () => {
+        showToast('Membuka formulir ubah password SSO');
+      });
+    }
+
+    if (btnDefaultRoom) {
+      btnDefaultRoom.addEventListener('click', () => {
+        showToast('Pengaturan ruangan default diperbarui');
+      });
+    }
+
+    if (btnNotification) {
+      btnNotification.addEventListener('click', () => {
+        showToast('Preferensi notifikasi push & WA');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.04)]" data-active-classes="text-secondary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs max-w-lg mx-auto"><a class="flex-1 flex flex-col items-center justify-center py-1 text-on-surface-variant hover:text-on-surface transition-colors min-h-[48px]" data-path="dashboard-user" href="#"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-sm text-label-sm mt-0.5">Beranda</span></a><a class="flex-1 flex flex-col items-center justify-center py-1 text-on-surface-variant hover:text-on-surface transition-colors min-h-[48px]" data-path="buat-tiket" href="#"><div class="w-10 h-10 -mt-3 rounded-full bg-secondary text-on-secondary shadow-[0_4px_10px_rgba(0,81,213,0.3)] flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">add</span></div><span class="font-label-sm text-label-sm mt-0.5">Buat Tiket</span></a><a class="flex-1 flex flex-col items-center justify-center py-1 text-on-surface-variant hover:text-on-surface transition-colors min-h-[48px]" data-path="daftar-tiket" href="#"><span class="material-symbols-outlined text-[24px]">confirmation_number</span><span class="font-label-sm text-label-sm mt-0.5">Tiket</span></a><a aria-current="page" class="flex-1 flex flex-col items-center justify-center py-1 transition-colors min-h-[48px] text-secondary font-semibold" data-path="profil-pengguna" href="#"><span class="material-symbols-outlined text-[24px]">account_circle</span><span class="font-label-sm text-label-sm mt-0.5">Profil</span></a></div></nav></body></html>
